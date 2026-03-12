@@ -1,0 +1,55 @@
+# Bỏ qua các thư mục tự sinh của Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Bỏ qua file MemoryCaptures vì nó rất nặng
+[Mm]emoryCaptures/
+
+# Bỏ qua các file cấu hình của IDE (Visual Studio, Rider)
+.vs/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Bỏ qua meta files của các file tự sinh
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Bỏ qua các file báo cáo crash
+sysinfo.txt
+crashlytics-build.properties
+
+# Bỏ qua các file Build thành phẩm
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Bỏ qua các file rác của Hệ điều hành (Windows, macOS)
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
